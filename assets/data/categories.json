@@ -1,0 +1,51 @@
+{
+  "store": {
+    "name": "NovaStore",
+    "subtitle": "Mini Katalog Uygulaması",
+    "bannerTitle": "Yeni Sezon Koleksiyonu",
+    "bannerDescription": "Elektronikten modaya seçkin ürünleri keşfedin.",
+    "bannerBadge": "API + Yerel Asset"
+  },
+  "categories": [
+    {
+      "id": "all",
+      "apiKey": "all",
+      "title": "Tümü",
+      "subtitle": "Tüm ürünleri incele",
+      "icon": "apps",
+      "colorHex": "#4F46E5"
+    },
+    {
+      "id": "electronics",
+      "apiKey": "electronics",
+      "title": "Elektronik",
+      "subtitle": "Akıllı cihazlar ve aksesuarlar",
+      "icon": "devices",
+      "colorHex": "#0284C7"
+    },
+    {
+      "id": "jewelery",
+      "apiKey": "jewelery",
+      "title": "Takı & Mücevher",
+      "subtitle": "Zarif yüzük, kolye ve bileklikler",
+      "icon": "diamond",
+      "colorHex": "#D97706"
+    },
+    {
+      "id": "mens_clothing",
+      "apiKey": "men's clothing",
+      "title": "Erkek Giyim",
+      "subtitle": "Günlük ve klasik parçalar",
+      "icon": "checkroom",
+      "colorHex": "#059669"
+    },
+    {
+      "id": "womens_clothing",
+      "apiKey": "women's clothing",
+      "title": "Kadın Giyim",
+      "subtitle": "Modern ve rahat tasarımlar",
+      "icon": "shopping_bag",
+      "colorHex": "#DB2777"
+    }
+  ]
+}
